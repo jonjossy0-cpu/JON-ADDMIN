@@ -15,7 +15,8 @@ import android.graphics.Color;
 import android.net.Uri;
 
 public class MainActivity extends Activity {
-    private static final String ADMIN_URL = "https://jonjossy0-cpu.github.io/JON-ADDMIN/";
+    // Use the verified Vercel Admin deployment so its server API routes work in the WebView.
+    private static final String ADMIN_URL = "https://jon-admin-preview.vercel.app/";
     private WebView webView;
     private ProgressBar progressBar;
 
